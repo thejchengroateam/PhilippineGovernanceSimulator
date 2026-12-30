@@ -1,0 +1,27 @@
+# UTF-8
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(26, 1, 0, 0),
+    prodvers=(26, 1, 0, 0),
+    mask=0x3f,
+    flags=0x2,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo([
+      StringTable('040904b0', [
+        StringStruct('Comments', 'Preview Build 26.1 - 2026 build 1, patch 0'),
+        StringStruct('FileDescription', 'Philippine Governance Simulator - Preview Build 26.1'),
+        StringStruct('FileVersion', '26.1.0'),
+        StringStruct('InternalName', 'PhilippineGovernanceSimulator'),
+        StringStruct('OriginalFilename', 'Philippine Governance Simulator.exe'),
+        StringStruct('ProductName', 'Philippine Governance Simulator'),
+        StringStruct('ProductVersion', '26.1.0')
+      ])
+    ]),
+    VarFileInfo([VarStruct('Translation', [1033, 1200])])
+  ]
+)

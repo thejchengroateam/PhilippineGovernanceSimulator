@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "philippine-governance-simulator"
+version = "26.1.0"
+description = "A 2D and text-based simulator of Philippine politics and government."
+readme = "README.md"
+requires-python = ">=3.11"
+keywords = ["game", "governance", "philippines", "simulation"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Games/Entertainment :: Simulation",
+]
+dependencies = [
+    "pygame-ce>=2.5.9,<3",
+    "pygame-gui>=0.6.14,<1",
+    "numpy>=2.6,<3",
+    "opensimplex>=0.4.5.1,<0.5",
+    "pillow>=13,<14",
+    "geopandas>=1.2.1,<2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pyinstaller>=6.22.3,<7",
+    "pytest>=9.2,<10",
+]
+
+[project.scripts]
+philippine-governance-simulator = "philippine_governance_simulator.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"philippine_governance_simulator.ui" = ["assets/*.otf", "assets/licenses/*.txt"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
